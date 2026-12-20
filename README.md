@@ -1,8 +1,8 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p align="left"> 
-  Sou um dev <strong>Junior</strong>.<br>
-No momento trabalho e estudo, porém estou buscando novas oportunidades.
+  Sou um dev <strong>Sênior</strong>.<br>
+Tenho uma empresa de Gerenciamento de I.T e Desenvolvimento , porém estou buscando novas oportunidades.
 </p>
 
 <p align="left">
